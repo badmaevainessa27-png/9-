@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Интерактивная лекция №8: профессия фронтенд-разработчика — роли, фреймворки, API, карьера, портфолио и план на 90 дней.">
+<title>Лекция 08 · Профессия фронтенд-разработчика</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div class="particles" id="particles"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+<a class="brand" href="#hero" aria-label="Лекция 08, на главную">
+<span class="brand-mark">08</span>
+<span class="brand-text"><b>FRONTEND TRACK</b><span>профессия · навыки · карьера</span></span>
+</a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню"><span></span></button>
+<nav class="nav-links" id="navLinks" aria-label="Разделы лекции">
+<a href="#map">Роли</a>
+<a href="#frameworks">Фреймворки</a>
+<a href="#backend">API</a>
+<a href="#career">Карьера</a>
+<a href="#portfolio">Портфолио</a>
+<a href="#quiz">Тест</a>
+<a class="nav-cta" href="#plan">План 90 дней</a>
+</nav>
+<div class="progress-line" id="progressLine"></div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Лекция 08 · Финал курса</span>
+<h1>Фронтенд — это <span class="grad-text">профессия</span>, а не набор тегов</h1>
+<p class="lead">Вы научились верстать, работать с DOM, подключать API и публиковать проекты. Теперь соберём это в карьеру: разберём роли в команде, место фреймворков, минимум о сервере, ступени роста и конкретный план действий на 90 дней.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#map">Смотреть роли <span aria-hidden="true">→</span></a>
+<a class="btn btn-ghost" href="#plan">Открыть план</a>
+</div>
+<div class="hero-stats">
+<div class="stat"><b>6</b><span>ролей в команде</span></div>
+<div class="stat"><b>4</b><span>ступени карьеры</span></div>
+<div class="stat"><b>90</b><span>дней до оффера</span></div>
+</div>
+</div>
+<div class="hero-card">
+<div class="terminal">
+<div class="terminal-bar">
+<span class="dot r"></span><span class="dot a"></span><span class="dot g"></span>
+<span class="terminal-title">career.js</span>
+</div>
+<div class="terminal-body" aria-label="Пример кода карьерного пути">
+<div class="tline"><span class="tc">// с чего начинается рост</span></div>
+<div class="tline"><span class="tk">const</span> <span class="tf">path</span> = {</div>
+<div class="tline">&nbsp;&nbsp;base: [<span class="ts">'HTML'</span>, <span class="ts">'CSS'</span>, <span class="ts">'JS'</span>],</div>
+<div class="tline">&nbsp;&nbsp;tools: [<span class="ts">'Git'</span>, <span class="ts">'Vite'</span>, <span class="ts">'framework'</span>],</div>
+<div class="tline">&nbsp;&nbsp;proof: <span class="ts">'2–3 живых проекта'</span>,</div>
+<div class="tline">&nbsp;&nbsp;goal: <span class="ts">'первый оффер'</span></div>
+<div class="tline">}; <span class="cursor"></span></div>
+</div>
+</div>
+<p class="hero-note"><b>Запомните:</b> фреймворк — это инструмент. Ценность инженера — в умении решать задачи, а не в знании одного API.</p>
+</div>
+</div>
+</section>
+
+<!-- РОЛИ -->
+<section id="map">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">01 · Роли в команде</span>
+<h2>Кем можно работать во фронтенде</h2>
+<p class="lead">Одна база — разные траектории. Выберите роль, чтобы увидеть зону ответственности, стек и порог входа.</p>
+</div>
+<div class="spec-layout">
+<div class="spec-list reveal" id="specList" role="tablist" aria-label="Роли во фронтенде"></div>
+<article class="card spec-detail reveal" id="specDetail" aria-live="polite"></article>
+</div>
+</div>
+</section>
+
+<!-- ФРЕЙМВОРКИ -->
+<section id="frameworks">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">02 · Лаборатория фреймворков</span>
+<h2>Одна кнопка — четыре подхода</h2>
+<p class="lead">Фреймворк организует код: компоненты, состояние, переиспользование. Переключайте подход и настраивайте параметры — превью и код обновляются мгновенно.</p>
+</div>
+<div class="lab">
+<div class="card reveal">
+<div class="tabs" id="fwTabs" role="tablist" aria-label="Фреймворки"></div>
+<div class="framework-info" id="fwInfo"></div>
+<div class="code-panel">
+<div class="code-head"><span id="codeFile">Button.jsx</span><button class="copy-btn" id="copyCode">Скопировать</button></div>
+<pre id="codeOut" aria-live="polite"></pre>
+</div>
+</div>
+<div class="card sandbox reveal">
+<div class="preview-stage">
+<button class="demo-btn" id="demoBtn" type="button"></button>
+</div>
+<div class="controls" aria-label="Параметры компонента">
+<div class="control">
+<label for="labelInput">Текст кнопки</label>
+<input type="text" id="labelInput" value="Записаться" maxlength="28">
+</div>
+<div class="control">
+<label for="countOut">Счётчик</label>
+<div class="stepper">
+<button type="button" id="countMinus" aria-label="Уменьшить">−</button>
+<output id="countOut">3</output>
+<button type="button" id="countPlus" aria-label="Увеличить">+</button>
+</div>
+</div>
+<div class="control">
+<label for="variantSelect">Вариант</label>
+<select id="variantSelect">
+<option value="primary">Primary</option>
+<option value="ghost">Ghost</option>
+<option value="danger">Danger</option>
+<option value="success">Success</option>
+</select>
+</div>
+<div class="control">
+<label for="sizeRange">Шрифт · <span id="sizeVal">16</span>px</label>
+<input type="range" id="sizeRange" min="12" max="24" value="16">
+</div>
+<div class="control">
+<label for="radiusRange">Скругление · <span id="radiusVal">12</span>px</label>
+<input type="range" id="radiusRange" min="0" max="28" value="12">
+</div>
+<div class="control">
+<label for="padRange">Отступ · <span id="padVal">14</span>px</label>
+<input type="range" id="padRange" min="8" max="24" value="14">
+</div>
+<div class="control toggle-row">
+<label for="badgeToggle" style="margin:0">Бейдж</label>
+<span class="switch"><input type="checkbox" id="badgeToggle" checked><i></i></span>
+</div>
+<div class="control toggle-row">
+<label for="disabledToggle" style="margin:0">Disabled</label>
+<span class="switch"><input type="checkbox" id="disabledToggle"><i></i></span>
+</div>
+<div class="control toggle-row">
+<label for="glowToggle" style="margin:0">Свечение</label>
+<span class="switch"><input type="checkbox" id="glowToggle" checked><i></i></span>
+</div>
+<div class="control toggle-row">
+<label for="iconToggle" style="margin:0">Иконка</label>
+<span class="switch"><input type="checkbox" id="iconToggle" checked><i></i></span>
+</div>
+<div class="control-actions">
+<button class="mini-btn" id="resetSandbox" type="button">Сброс</button>
+<button class="mini-btn" id="randomSandbox" type="button">Случайно</button>
+<button class="mini-btn accent" id="exportSandbox" type="button">Экспорт JSON</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- API / БЭКЕНД -->
+<section id="backend">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">03 · Минимум о сервере</span>
+<h2>Путь запроса: от клика до ответа</h2>
+<p class="lead">Фронтендеру не обязательно писать сервер, но понимать путь данных — обязательно. Нажмите на шаг, чтобы увидеть, что происходит и какой код за это отвечает.</p>
+</div>
+<div class="flow reveal" id="flowSteps" role="tablist" aria-label="Путь запроса"></div>
+<div class="flow-detail reveal" id="flowDetail"></div>
+</div>
+</section>
+
+<!-- КАРЬЕРА -->
+<section id="career">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">04 · Карьерная лестница</span>
+<h2>Junior → Middle → Senior → Lead</h2>
+<p class="lead">Уровни отличаются не стажем, а самостоятельностью и влиянием на продукт. Выберите ступень, чтобы увидеть ожидания и ориентиры по доходу.</p>
+</div>
+<div class="ladder reveal" id="ladder" role="tablist" aria-label="Уровни карьеры"></div>
+<div class="career-detail reveal">
+<article class="card" id="careerCard" aria-live="polite"></article>
+<aside class="salary" aria-live="polite">
+<h4>Ориентир по доходу</h4>
+<div class="salary-band"><span class="salary-marker" id="salaryMarker"></span></div>
+<div class="salary-labels"><span>старт</span><span>рост</span><span>экспертиза</span></div>
+<div class="salary-value" id="salaryValue"></div>
+<p class="salary-note">Цифры условные: зависят от рынка, города, компании и результатов собеседования. Это карта, а не обещание.</p>
+</aside>
+</div>
+</div>
+</section>
+
+<!-- ПОРТФОЛИО -->
+<section id="portfolio">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">05 · Портфолио</span>
+<h2>Важны решения, а не количество проектов</h2>
+<p class="lead">Работодателю нужно увидеть, как вы думаете: структура кода, доступность, состояния загрузки и ошибок, живое демо и понятный README. Сгенерируйте идею и проверьте себя по чек-листу.</p>
+</div>
+<div class="portfolio-grid">
+<div class="idea-box reveal">
+<span class="badge lime">Генератор идей</span>
+<h3 id="ideaTitle">Дашборд привычек с фильтрами</h3>
+<p id="ideaDesc">Пользователь отмечает прогресс, фильтрует записи по неделям и видит статистику. Данные в localStorage, есть пустое состояние и подтверждение удаления.</p>
+<div class="idea-stack" id="ideaStack"></div>
+<button class="btn btn-primary" id="newIdea" type="button">Другая идея <span aria-hidden="true">↻</span></button>
+</div>
+<div class="card reveal">
+<h3 style="margin-bottom:16px">Чек-лист сильного проекта</h3>
+<div class="checklist" id="portfolioChecklist"></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ТЕСТ -->
+<section id="quiz">
+<div class="wrap">
+<div class="section-head reveal" style="text-align:center">
+<span class="eyebrow" style="justify-content:center">06 · Проверка знаний</span>
+<h2>Тест: 10 вопросов</h2>
+<p class="lead" style="margin-left:auto;margin-right:auto">Вопросы про роли, фреймворки, API, доступность, производительность и карьеру. Отвечайте и сразу читайте объяснение.</p>
+</div>
+<div class="quiz-shell reveal">
+<div class="quiz-top">
+<span class="quiz-count" id="quizCount">Вопрос 1 / 10</span>
+<div class="quiz-progress"><i id="quizBar"></i></div>
+<span class="quiz-count" id="quizScore">Верно: 0</span>
+</div>
+<article class="card quiz-card" id="quizCard" aria-live="polite"></article>
+<div class="quiz-actions">
+<button class="btn btn-ghost" id="quizRestart" type="button">Начать заново</button>
+<button class="btn btn-primary" id="quizNext" type="button" disabled>Следующий →</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ПЛАН -->
+<section id="plan">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">07 · План развития</span>
+<h2>90 дней до уверенного Junior</h2>
+<p class="lead">Реалистичный маршрут: углубить JavaScript, освоить сборку и фреймворк, собрать портфолио и подготовиться к собеседованиям. Отмечайте выполненное — прогресс сохраняется в браузере.</p>
+</div>
+<div class="plan-grid reveal" id="planGrid"></div>
+<div class="card plan-summary reveal">
+<div>
+<h3>Общий прогресс</h3>
+<p style="color:var(--muted);font-size:.88rem;margin-top:4px">Пройдено <span id="planDone">0</span> из <span id="planTotal">0</span> задач</p>
+<div class="plan-bar"><i id="planBar"></i></div>
+</div>
+<div style="text-align:right">
+<div class="plan-pct" id="planPct">0%</div>
+<div class="plan-actions" style="margin-top:12px;justify-content:flex-end">
+<button class="mini-btn" id="planReset" type="button">Сбросить</button>
+<button class="mini-btn accent" id="planExport" type="button">Скачать план</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap footer-grid">
+<div>
+<p><b style="color:var(--text)">Лекция 08 · Профессия фронтенд-разработчика</b></p>
+<p style="margin-top:6px">Интерактивный конспект: роли, лаборатория компонентов, путь запроса, карьерная лестница, тест и план на 90 дней.</p>
+</div>
+<div class="footer-links">
+<a href="#hero">В начало</a>
+<a href="#frameworks">Лаборатория</a>
+<a href="#quiz">Тест</a>
+<a href="#plan">План</a>
+</div>
+</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
